@@ -8,7 +8,7 @@ Youtube Linki:https://youtu.be/QIEzHuzRZqw
 Listify, günlük alışveriş ihtiyaçlarınızı düzenli ve organize bir şekilde yönetmenizi sağlayan modern bir web uygulamasıdır. ASP.NET Core 9.0 teknolojisi ile geliştirilmiş olup, SQLite veritabanı kullanmaktadır.
 <br/>
 
-📝 Hazırlayanlar
+📝 Hazırlayan
 <br/>
 Hüseyin Cevher Aslan(132130049)
 
